@@ -3,10 +3,10 @@
         icon: navidrome
         href: https://navidrome.{{HOMEPAGE_VAR_DOMAIN}}
         description: Music
-        siteMonitor: http://192.168.1.24:4533
+        siteMonitor: http://192.168.1.120:4533
         widget:
           type: navidrome
-          url: http://192.168.1.24:4533
+          url: http://192.168.1.120:4533
           user: "{{HOMEPAGE_VAR_NAVIDROME_USER}}"
           token: "{{HOMEPAGE_VAR_NAVIDROME_TOKEN}}"
           salt: "{{HOMEPAGE_VAR_NAVIDROME_SALT}}"
@@ -15,50 +15,50 @@
         icon: jellyfin
         href: https://jellyfin.{{HOMEPAGE_VAR_DOMAIN}}
         description: Movies & TV
-        siteMonitor: http://192.168.1.23:8096
+        siteMonitor: http://192.168.1.124:8096
 
     - Miniflux:
         icon: miniflux
         href: https://miniflux.{{HOMEPAGE_VAR_DOMAIN}}
         description: News feeds
-        siteMonitor: http://192.168.1.24:9001
+        siteMonitor: http://192.168.1.120:9001
 
     - Immich:
         icon: immich
         href: https://immich.{{HOMEPAGE_VAR_DOMAIN}}
         description: Photos and videos
-        siteMonitor: http://192.168.1.24:2283
+        siteMonitor: http://192.168.1.120:2283
 
     - Paperless:
         icon: paperless-ngx
         href: https://paperless.{{HOMEPAGE_VAR_DOMAIN}}
         description: Digital document management
-        siteMonitor: http://192.168.1.24:8010
+        siteMonitor: http://192.168.1.120:8010
 
     - Actual Budget:
         icon: actual-budget
         href: https://budget.{{HOMEPAGE_VAR_DOMAIN}}
         description: Budgeting
-        siteMonitor: http://192.168.1.24:5006
+        siteMonitor: http://192.168.1.120:5006
 
     - Monica:
         icon: mdi-account-heart
         href: https://monica.{{HOMEPAGE_VAR_DOMAIN}}
         description: Contact & relationship management
-        siteMonitor: http://192.168.1.24:8080
+        siteMonitor: http://192.168.1.120:8080
 
     - Gramps:
         icon: mdi-family-tree
         href: https://gramps.{{HOMEPAGE_VAR_DOMAIN}}
         description: Family tree
-        siteMonitor: http://192.168.1.24:5000
+        siteMonitor: http://192.168.1.120:5000
 
 - Data and Downloads:
     - Forgejo:
         icon: forgejo
         href: https://forgejo.{{HOMEPAGE_VAR_DOMAIN}}
         description: Local source control
-        siteMonitor: http://192.168.1.24:3000
+        siteMonitor: http://192.168.1.120:3000
 
 - Proxmox:
     - pve-01:
@@ -67,7 +67,7 @@
         description: Hypervisor
         widget:
           type: proxmox
-          url: https://192.168.1.150:8006
+          url: https://192.168.1.100:8006
           node: pve-01
           username: "{{HOMEPAGE_VAR_PROXMOX_TOKEN}}"
           password: "{{HOMEPAGE_VAR_PROXMOX_SECRET}}"
@@ -77,10 +77,10 @@
         icon: adguard-home
         href: https://adguard.{{HOMEPAGE_VAR_DOMAIN}}
         description: DNS
-        siteMonitor: http://192.168.1.20:80
+        siteMonitor: http://192.168.1.110:80
         widget:
           type: adguard
-          url: http://192.168.1.20:80
+          url: http://192.168.1.110:80
           username: "{{HOMEPAGE_VAR_ADGUARD_USERNAME}}"
           password: "{{HOMEPAGE_VAR_ADGUARD_PASSWORD}}"
 
@@ -94,7 +94,7 @@
         icon: portainer
         href: https://portainer.{{HOMEPAGE_VAR_DOMAIN}}
         description: Docker on .24
-        siteMonitor: https://192.168.1.24:9443
+        siteMonitor: https://192.168.1.120:9443
 
     - Dozzle:
         icon: dozzle
@@ -106,13 +106,13 @@
         icon: home-assistant
         href: https://homeassistant.{{HOMEPAGE_VAR_DOMAIN}}
         description: Smart home
-        siteMonitor: http://192.168.1.22:8123
+        siteMonitor: http://192.168.1.122:8123
 
     - Nginx Proxy Manager:
         icon: nginx-proxy-manager
         href: https://nginx.{{HOMEPAGE_VAR_DOMAIN}}
         description: Backup proxy server
-        siteMonitor: http://192.168.1.24:81
+        siteMonitor: http://192.168.1.120:81
 
     - Uptime Kuma:
         icon: uptime-kuma
@@ -120,7 +120,7 @@
         description: Up/down checks
         widget:
           type: uptimekuma
-          url: http://192.168.1.17:3001
+          url: http://192.168.1.121:3001
           slug: applications
 
     - Glances:
